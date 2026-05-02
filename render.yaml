@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: sasp-mdt-website
+    env: node
+    buildCommand: npm install
+    startCommand: npm start
+    autoDeploy: true
+    envVars:
+      - key: ALLOW_CLIENT_WEBHOOKS
+        value: false
